@@ -4,12 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dentro del sistema </title>
+    <link rel="stylesheet" href="home_style.css">
 </head>
 <body>
     <div id="container">
         <h1>DATAPUB SYSTEM</h1>
-        <p>Has iniciado sesión correctamente.</p>
-        <button onclick="cerrarSesion()">Cerrar Sesión</button>
+        <ul>
+            <li><button id="button_buscador_filtro">Buscador por filtro</button></li>
+        </ul>
+        <div id="container_informacion">
+            <li>
+                <ul>Fecha:</ul>
+                <input type="text">
+                <ul>Hora:</ul>
+                <input type="text">
+            </li>
+            <table id="table">
+                <thead>
+                    <tr>
+                        <th>Sesores</th>
+                        <th>Valor</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="table_body">
+                    <tr>
+                        <td>Temperatura</td><dl></dl>
+                        <td>-----</td>
+                        <td>-----</td>
+                    </tr>
+                    <tr>
+                        <td>Humedad</td>
+                        <td>-----</td>
+                        <td>-----</td>
+                    </tr>
+                    <tr>
+                        <td>Distancia</td>
+                        <td>-----</td>
+                        <td>-----</td>
+                    </tr>
+                    <tr>
+                        <td>Gas</td>
+                        <td>-----</td>
+                        <td>-----</td>
+                    </tr>
+                    <tr>
+                        <td>Alarma</td>
+                        <td>-----</td>
+                        <td>-----</td>
+                    </tr>
+                </tbody>
+            </table><dl></dl>
+        </div>
+        <button id="button_cerrar_sesion" onclick="cerrarSesion()">Cerrar Sesión</button>
     </div>
+    <script src="home_script.js"></script>
 </body>
 </html>
